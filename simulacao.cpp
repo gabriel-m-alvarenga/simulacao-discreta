@@ -134,8 +134,8 @@ bool processarDoc(const std::string& pathOrigem, const std::string& pathDestino,
 }
 
 int main(int argc, char* argv[]) {
-    // Modo 1: Uso via terminal para criptografar um arquivo do repositório Crypto++
-    // Exemplo: ./cesar ./cryptopp/TestVectors/aes.txt ./aes_cifrado.txt
+    //usa o terminal com dois argumentos, arquivo de origem e arquivo de destino
+    //ex: .\simulacao.exe .\Dados\arquivo.txt .\Dados\arquivo_criptografado.txt
     if (argc == 3) {
         std::string origem = argv[1];
         std::string destino = argv[2];
